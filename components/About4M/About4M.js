@@ -64,7 +64,9 @@ const About4M = (props) => {
                                     whileTap={{ scale: 0.97 }}
                                     transition={{ type: 'spring', stiffness: 360, damping: 22 }}
                                 >
-                                    <Link onClick={ClickHandler} href="/about" className="theme-btn">About Us</Link>
+                                    <Link onClick={ClickHandler} href={props.ctaHref || '/about'} className="theme-btn">
+                                        {props.ctaLabel || 'About Us'}
+                                    </Link>
                                 </motion.div>
                             </FadeInView>
                         </div>
